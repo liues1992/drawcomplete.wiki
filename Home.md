@@ -1,4 +1,4 @@
-Welcome to the drawcomplete wiki!
+# 绘画大全
 - 基础
 - [[人体]]
 - 渲染
